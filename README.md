@@ -5,6 +5,7 @@ Projeto de banco de dados para simulação de um sistema de vendas, com análise
 
 ## Tecnologias
 - MySQL
+- Power BI
 
 ## Funcionalidades
 - Cadastro de clientes, produtos e pedidos
