@@ -1,18 +1,26 @@
-# Dashboard de Vendas com Power BI
+# Sistema de Vendas com MySQL
 
 ## Descrição
-Dashboard desenvolvido para análise de vendas com base em dados de um arquivo CSV.
+Projeto de banco de dados para simulação de um sistema de vendas, com análise de dados utilizando SQL.
 
 ## Tecnologias
-- Power BI
-- CSV
+- MySQL
 
-## Indicadores
+## Funcionalidades
+- Cadastro de clientes, produtos e pedidos
+- Consultas com JOIN
 - Faturamento total
-- Vendas por produto
 - Vendas por cidade
+- Produtos mais vendidos
 
 ## Objetivo
-Praticar visualização de dados e criação de dashboards para apoio na tomada de decisão.
+Praticar modelagem de banco de dados e consultas SQL utilizadas no mercado. 
 
-![Resultado](dashboard.png)
+## 📷 Resultado das consultas
+
+![Resultado](resultado-consulta-faturamentototal.png)
+
+![Resultado](resultado-consulta-produtoVendido.png)
+
+![Resultado](resultado-consulta-vendasPorCidade.png)
+
