@@ -13,8 +13,8 @@ Projeto de banco de dados para simulação de um sistema de vendas, com análise
 - Vendas por cidade
 - Produtos mais vendidos
 
-## Objetivo
-Praticar modelagem de banco de dados e consultas SQL utilizadas no mercado. 
+## 🎯 Objetivo
+Praticar modelagem de banco de dados, consultas SQL e criação de dashboards para análise de dados.
 
 ## 📷 Resultado das consultas
 
@@ -23,4 +23,8 @@ Praticar modelagem de banco de dados e consultas SQL utilizadas no mercado.
 ![Resultado](resultado-consulta-produtoVendido.png)
 
 ![Resultado](resultado-consulta-vendasPorCidade.png)
+
+## 📊 Dashboard Power BI
+
+![Dashboard](dashboard.png)
 
